@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elite Sports Store</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fas fa-bolt"></i></span>
+        <span class="logo-text">ELITE<span class="logo-accent">SPORTS</span></span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#categories" class="nav-link">Categories</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#offers" class="nav-link">Offers</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Cart & Hamburger -->
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== CART SIDEBAR ===================== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">Total: <span id="cartTotal">₹0</span></div>
+      <button class="btn-primary checkout-btn">Checkout <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </aside>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="home">
+    <!-- Animated background shapes -->
+    <div class="hero-bg">
+      <div class="hero-shape s1"></div>
+      <div class="hero-shape s2"></div>
+      <div class="hero-shape s3"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-tag reveal">🏆 India's Premier Sports Destination</p>
+      <h1 class="hero-title reveal">
+        GEAR UP.<br/>
+        <span class="accent">PLAY HARD.</span><br/>
+        WIN BIG.
+      </h1>
+      <p class="hero-sub reveal">
+        Premium sports equipment for champions. From cricket pitches to gym floors — we've got everything you need to dominate your game.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#products" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+        <a href="#categories" class="btn-ghost">Browse Categories</a>
+      </div>
+      <!-- Stats bar -->
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Products</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">50K+</span><span class="stat-label">Happy Customers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Sport Categories</span></div>
+      </div>
+    </div>
+
+    <div class="hero-image reveal">
+      <div class="hero-img-frame">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=600&q=80" alt="Sports Hero" />
+        <div class="hero-img-badge">
+          <i class="fas fa-medal"></i>
+          <span>Pro Grade</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== CATEGORIES SECTION ===================== -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Browse By Sport</p>
+        <h2 class="section-title">Shop <span class="accent">Categories</span></h2>
+      </div>
+
+      <div class="categories-grid">
+        <!-- Cricket -->
+        <div class="cat-card reveal" data-cat="cricket">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=400&q=80" alt="Cricket"/>
+            <div class="cat-overlay">
+              <a href="#products" class="cat-shop-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="cat-info">
+            <i class="fas fa-cricket-bat-ball cat-icon"></i>
+            <h3>Cricket</h3>
+            <p>Bats, balls, pads & more</p>
+          </div>
+        </div>
+
+        <!-- Football -->
+        <div class="cat-card reveal" data-cat="football">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=400&q=80" alt="Football"/>
+            <div class="cat-overlay">
+              <a href="#products" class="cat-shop-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="cat-info">
+            <i class="fas fa-futbol cat-icon"></i>
+            <h3>Football</h3>
+            <p>Boots, balls & kits</p>
+          </div>
+        </div>
+
+        <!-- Basketball -->
+        <div class="cat-card reveal" data-cat="basketball">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400&q=80" alt="Basketball"/>
+            <div class="cat-overlay">
+              <a href="#products" class="cat-shop-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="cat-info">
+            <i class="fas fa-basketball cat-icon"></i>
+            <h3>Basketball</h3>
+            <p>Balls, hoops & apparel</p>
+          </div>
+        </div>
+
+        <!-- Fitness -->
+        <div class="cat-card reveal" data-cat="fitness">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80" alt="Fitness"/>
+            <div class="cat-overlay">
+              <a href="#products" class="cat-shop-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="cat-info">
+            <i class="fas fa-dumbbell cat-icon"></i>
+            <h3>Fitness</h3>
+            <p>Gym equipment & gear</p>
+          </div>
+        </div>
+
+        <!-- Accessories -->
+        <div class="cat-card reveal" data-cat="accessories">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Accessories"/>
+            <div class="cat-overlay">
+              <a href="#products" class="cat-shop-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="cat-info">
+            <i class="fas fa-shoe-prints cat-icon"></i>
+            <h3>Accessories</h3>
+            <p>Shoes, bags & more</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUCTS SECTION ===================== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Top Picks</p>
+        <h2 class="section-title">Featured <span class="accent">Products</span></h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cricket">Cricket</button>
+        <button class="filter-btn" data-filter="football">Football</button>
+        <button class="filter-btn" data-filter="basketball">Basketball</button>
+        <button class="filter-btn" data-filter="fitness">Fitness</button>
+        <button class="filter-btn" data-filter="accessories">Accessories</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="products-grid" id="productsGrid">
+
+        <!-- 1. Cricket Bat -->
+        <div class="product-card reveal" data-category="cricket">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=400&q=80" alt="Cricket Bat" loading="lazy"/>
+            <span class="product-badge">Best Seller</span>
+            <div class="product-actions">
+              <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+              <button class="quickview-btn"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Cricket</span>
+            <h3 class="product-name">SS Ton Pro Cricket Bat</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(128)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">₹3,499</span>
+              <span class="product-old-price">₹4,999</span>
+              <span class="product-discount">-30%</span>
+            </div>
+            <button class="add-to-cart btn-primary" data-name="SS Ton Pro Cricket Bat" data-price="3499">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. Football -->
+        <div class="product-card reveal" data-category="football">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=400&q=80" alt="Football" loading="lazy"/>
+            <span class="product-badge new">New</span>
+            <div class="product-actions">
+              <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+              <button class="quickview-btn"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Football</span>
+            <h3 class="product-name">Nike Strike Pro Football</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(214)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">₹2,299</span>
+              <span class="product-old-price">₹2,999</span>
+              <span class="product-discount">-23%</span>
+            </div>
+            <button class="add-to-cart btn-primary" data-name="Nike Strike Pro Football" data-price="2299">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- 3. Basketball -->
+        <div class="product-card reveal" data-category="basketball">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400&q=80" alt="Basketball" loading="lazy"/>
+            <div class="product-actions">
+              <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+              <button class="quickview-btn"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Basketball</span>
+            <h3 class="product-name">Spalding NBA Official Basketball</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(97)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">₹4,199</span>
+              <span class="product-old-price">₹5,500</span>
+              <span class="product-discount">-24%</span>
+            </div>
+            <button class="add-to-cart btn-primary" data-name="Spalding NBA Official Basketball" data-price="4199">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- 4. Running Shoes -->
+        <div class="product-card reveal" data-category="accessories">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Running Shoes" loading="lazy"/>
+            <span class="product-badge">Hot</span>
+            <div class="product-actions">
+              <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+              <button class="quickview-btn"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Accessories</span>
+            <h3 class="product-name">Adidas Ultraboost Running Shoes</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(342)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">₹8,999</span>
+              <span class="product-old-price">₹12,000</span>
+              <span class="product-discount">-25%</span>
+            </div>
+            <button class="add-to-cart btn-primary" data-name="Adidas Ultraboost Running Shoes" data-price="8999">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- 5. Gym Dumbbells -->
+        <div class="product-card reveal" data-category="fitness">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80" alt="Gym Equipment" loading="lazy"/>
+            <div class="product-actions">
+              <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+              <button class="quickview-btn"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Fitness</span>
+            <h3 class="product-name">Pro Adjustable Dumbbell Set</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>(76)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">₹6,799</span>
+              <span class="product-old-price">₹8,999</span>
+              <span class="product-discount">-24%</span>
+            </div>
+            <button class="add-to-cart btn-primary" data-name="Pro Adjustable Dumbbell Set" data-price="6799">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- 6. Cricket Helmet -->
+        <div class="product-card reveal" data-category="cricket">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=400&q=80" alt="Cricket Helmet" loading="lazy"/>
+            <span class="product-badge new">New</span>
+            <div class="product-actions">
+              <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+              <button class="quickview-btn"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Cricket</span>
+            <h3 class="product-name">Shrey Pro Guard Cricket Helmet</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(54)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">₹5,299</span>
+              <span class="product-old-price">₹7,000</span>
+              <span class="product-discount">-24%</span>
+            </div>
+            <button class="add-to-cart btn-primary" data-name="Shrey Pro Guard Cricket Helmet" data-price="5299">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- 7. Football Boots -->
+        <div class="product-card reveal" data-category="football">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Football Boots" loading="lazy"/>
+            <div class="product-actions">
+              <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+              <button class="quickview-btn"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Football</span>
+            <h3 class="product-name">Puma King Pro Football Boots</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(189)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">₹7,499</span>
+              <span class="product-old-price">₹9,500</span>
+              <span class="product-discount">-21%</span>
+            </div>
+            <button class="add-to-cart btn-primary" data-name="Puma King Pro Football Boots" data-price="7499">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- 8. Yoga Mat -->
+        <div class="product-card reveal" data-category="fitness">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&q=80" alt="Yoga Mat" loading="lazy"/>
+            <div class="product-actions">
+              <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+              <button class="quickview-btn"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Fitness</span>
+            <h3 class="product-name">Liforme Premium Yoga Mat</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(231)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">₹1,999</span>
+              <span class="product-old-price">₹2,799</span>
+              <span class="product-discount">-29%</span>
+            </div>
+            <button class="add-to-cart btn-primary" data-name="Liforme Premium Yoga Mat" data-price="1999">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== OFFERS SECTION ===================== -->
+  <section class="offers" id="offers">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Limited Time</p>
+        <h2 class="section-title">Hot <span class="accent">Deals</span></h2>
+      </div>
+      <div class="offers-grid">
+        <div class="offer-card big reveal">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=700&q=80" alt="Big Offer"/>
+          <div class="offer-content">
+            <span class="offer-tag">Mega Sale</span>
+            <h3>Up to 40% Off<br/>All Cricket Gear</h3>
+            <p>Shop premium bats, pads & helmets at unbeatable prices.</p>
+            <a href="#products" class="btn-primary">Shop Now</a>
+          </div>
+        </div>
+        <div class="offer-card small reveal">
+          <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=400&q=80" alt="Football Offer"/>
+          <div class="offer-content">
+            <span class="offer-tag">Football Week</span>
+            <h3>Flat ₹500 Off<br/>On Footballs</h3>
+            <a href="#products" class="btn-ghost">Grab Deal</a>
+          </div>
+        </div>
+        <div class="offer-card small reveal">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80" alt="Gym Offer"/>
+          <div class="offer-content">
+            <span class="offer-tag">Gym Essentials</span>
+            <h3>Buy 2 Get 1<br/>Free on Gym Gear</h3>
+            <a href="#products" class="btn-ghost">Grab Deal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-img-col reveal">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80" alt="About Elite Sports"/>
+          <div class="about-exp-badge">
+            <span class="exp-num">15+</span>
+            <span class="exp-label">Years of Excellence</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <p class="section-tag">Who We Are</p>
+        <h2 class="section-title">About <span class="accent">Elite Sports</span></h2>
+        <p class="about-lead">We are India's trusted destination for premium sports equipment, gear, and accessories — built for athletes, by athletes.</p>
+        <p class="about-body">Founded in 2009 in Sangli, Maharashtra, Elite Sports Store has grown from a small local shop to one of India's most loved sports retailers. We stock over 500 products across 15 sport categories and serve more than 50,000 happy customers nationwide.</p>
+
+        <div class="about-pillars">
+          <div class="pillar">
+            <i class="fas fa-shield-halved"></i>
+            <div>
+              <h4>Quality Guaranteed</h4>
+              <p>Every product is sourced from certified manufacturers and tested for performance.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <i class="fas fa-trophy"></i>
+            <div>
+              <h4>Champion's Choice</h4>
+              <p>Used and trusted by professional athletes and state-level champions.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <i class="fas fa-headset"></i>
+            <div>
+              <h4>Expert Support</h4>
+              <p>Our sports experts are available to help you choose the right gear.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn-primary">Get In Touch <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Reach Out</p>
+        <h2 class="section-title">Contact <span class="accent">Us</span></h2>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info -->
+        <div class="contact-info reveal">
+          <h3>Visit Our Store</h3>
+
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Address</strong>
+              <p>Shop No. 12, Sports Complex, Miraj Road,<br/>Sangli – 416416, Maharashtra, India</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong>Phone</strong>
+              <p>+91 98765 43210<br/>+91 91234 56789</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <p>info@elitesports.in<br/>support@elitesports.in</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong>Store Hours</strong>
+              <p>Mon–Sat: 9:00 AM – 9:00 PM<br/>Sunday: 10:00 AM – 6:00 PM</p>
+            </div>
+          </div>
+
+          <!-- Social Media -->
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <div class="input-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="name" placeholder="Your name" required/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <div class="input-wrap">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="email" placeholder="your@email.com" required/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone (Optional)</label>
+              <div class="input-wrap">
+                <i class="fas fa-phone"></i>
+                <input type="tel" id="phone" placeholder="+91 00000 00000"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fas fa-message"></i>
+                <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn-primary full-width">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! We'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <!-- Brand -->
+        <div class="footer-col brand-col">
+          <a href="#home" class="logo footer-logo">
+            <span class="logo-icon"><i class="fas fa-bolt"></i></span>
+            <span class="logo-text">ELITE<span class="logo-accent">SPORTS</span></span>
+          </a>
+          <p>Your one-stop destination for premium sports equipment. Gear up, play hard, and win big with Elite Sports Store.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn sm" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn sm" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn sm" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn sm" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#categories">Cricket</a></li>
+            <li><a href="#categories">Football</a></li>
+            <li><a href="#categories">Basketball</a></li>
+            <li><a href="#categories">Fitness</a></li>
+            <li><a href="#categories">Accessories</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col newsletter-col">
+          <h4>Newsletter</h4>
+          <p>Subscribe for exclusive deals, new arrivals & sports tips.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required/>
+            <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+          </form>
+          <div class="payment-icons">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-google-pay"></i>
+            <i class="fab fa-cc-paypal"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2024 Elite Sports Store. All rights reserved. Made with <i class="fas fa-heart" style="color:var(--red)"></i> in Sangli, Maharashtra.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
